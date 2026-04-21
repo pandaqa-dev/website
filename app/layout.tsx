@@ -51,12 +51,21 @@ export const metadata: Metadata = {
     title: "PandaQA — AI QA for browser and manual testing",
     description:
       "Describe a test in plain English. The panda runs it, reports it, explains what broke. No Playwright, no code.",
+    images: [
+      {
+        url: "/images/banner.png",
+        width: 1200,
+        height: 630,
+        alt: "PandaQA — automate browser testing without code via AI prompts",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "PandaQA — AI QA for browser and manual testing",
     description:
       "Describe a test in plain English. The panda runs it, reports it, explains what broke.",
+    images: ["/images/banner.png"],
   },
   robots: { index: true, follow: true },
   icons: {
