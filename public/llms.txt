@@ -1,0 +1,38 @@
+# PandaQA
+
+> Visual, AI-powered browser QA testing for non-engineers. Describe a test in plain English — an AI agent runs it in a real browser, captures a video, and explains what broke.
+
+## What PandaQA is
+- A web UI testing tool that replaces hand-written Playwright/Selenium scripts with natural-language test descriptions.
+- Built for QA engineers, product managers, and operations — anyone who knows *what* to test without needing to know *how* to code it.
+- Runs tests in real Chromium browsers across desktop, tablet, and mobile viewports.
+
+## Core capabilities
+- **Actions**: navigate, click, type, fill forms, switch iframes/tabs, select dropdowns, check radios and checkboxes.
+- **Assertions**: element visibility, text match, URL, counts, numeric compares, AI semantic checks ("invoice looks correct").
+- **Capture**: pull text/numbers from any element by intent, label them, reference later for before/after comparisons.
+- **Reports**: video + step trace + DOM snapshots + AI root-cause hypothesis on every failure.
+- **Smart waiting**: no fixed sleeps — waits until the element is actually ready.
+- **Self-healing locators**: elements stored as intent, not fragile XPath.
+- **Files and downloads**: verify PDF invoices, filenames, contents.
+- **Data-driven runs**: one test over a table of inputs; re-run only failed rows.
+- **Reusable components**: "Login as role X" — write once, call from every test.
+- **CAPTCHA and Cloudflare**: reCAPTCHA, Turnstile, hCaptcha, WAF bypass built in.
+- **Secrets stay secret**: passwords encrypted and masked in video, screenshots, trace.
+- **Suites and schedules**: smoke on every commit, regression nightly, critical-path 24/7.
+
+## How it works
+1. Describe the test in plain English (for example: "Sign in with email and password, go to profile, verify the name is John").
+2. Review the generated steps — the AI turns your description into explicit navigate / fill / click / assert / capture operations.
+3. Watch it run in a real browser with a video recording, full trace, and an AI explanation of any failure.
+
+## Who it's for
+- **QA engineers** who want to replace brittle hand-written scripts with natural-language tests.
+- **Product managers** who want to verify flows without waiting on engineering.
+- **Operations and support** teams who need to monitor critical paths.
+- **Founders and solo builders** who need end-to-end coverage without writing code.
+
+## Links
+- Homepage: https://pandaqa.ai
+- App: https://app.pandaqa.ai
+- Sitemap: https://pandaqa.ai/sitemap.xml
