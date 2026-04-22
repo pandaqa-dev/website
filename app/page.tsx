@@ -133,10 +133,10 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="text-2xl font-semibold tracking-tight">
-                    6× faster
+                    6x
                   </div>
                   <div className="mt-0.5 text-sm text-ink-500">
-                    Than manually
+                    Faster than manual
                   </div>
                 </div>
                 <div>
